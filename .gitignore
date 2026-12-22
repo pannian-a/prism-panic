@@ -1,0 +1,8 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log
+
+# NOTE: .idea/, .junie/ and .air/ are intentionally NOT ignored.
+# The Cloud9 x JetBrains rules encourage committing them as supporting
+# evidence of JetBrains tool use.
